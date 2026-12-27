@@ -1,7 +1,7 @@
 (function () {
   var root = document.documentElement;
   var key = "capylow.lang";
-  var supported = ["en", "pl"];
+  var supported = ["en", "pl", "de", "ru"];
   var aliases = {};
   var visibility = document.createElement("style");
 
